@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMEER Plus</title>
+<style>
+body {font-family: Tahoma, sans-serif; background:#f4f8ff; margin:0; padding:0; color:#222;}
+header {background: linear-gradient(90deg,#005eff,#00aaff); color:white; text-align:center; padding:1.5rem 0; font-size:2rem; font-weight:bold;}
+main {max-width:900px; margin:20px auto; padding:10px;}
+section {background:white; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.1); margin-bottom:20px; padding:20px;}
+button {background:#e9f1ff; cursor:pointer; padding:10px; width:100%; text-align:right; border:none; outline:none; border-radius:8px; margin-bottom:5px;}
+button:hover {background:#d4e6ff;}
+iframe {width:100%; height:480px; margin-top:10px; border:none;}
+footer {text-align:center; color:#666; padding:15px; font-size:0.9rem;}
+</style>
+</head>
+<body>
+<header>AMEER Plus</header>
+<main>
+
+<section>
+<h2>الكيمياء</h2>
+<button onclick="document.getElementById('chem').src='https://www.youtube.com/embed/videoseries?list=PLhb3vxR6OHcLJ8oH5xJr05V7AGmXQq0xG'">عرض محاضرات الكيمياء</button>
+<iframe id="chem"></iframe>
+</section>
+
+<section>
+<h2>الأحياء</h2>
+<button onclick="document.getElementById('bio').src='https://www.youtube.com/embed/videoseries?list=PLc1dSFzbwObz8EGQPCLwp7-O_6dogHpkG'">عرض محاضرات الأحياء</button>
+<iframe id="bio"></iframe>
+</section>
+
+<section>
+<h2>الرياضيات</h2>
+<button onclick="document.getElementById('math').src='https://www.youtube.com/embed/videoseries?list=PL7YQd4xmTpZZDJ3a-bw9vlHmj9y-G1uHQ'">عرض محاضرات الرياضيات</button>
+<iframe id="math"></iframe>
+</section>
+
+<section>
+<h2>الفيزياء</h2>
+<button onclick="document.getElementById('phy').src='https://www.youtube.com/embed/videoseries?list=PLTGUP-aD9V7Ted9gYsq5gLhPPdkL1Epnr'">عرض محاضرات الفيزياء</button>
+<iframe id="phy"></iframe>
+</section>
+
+<section>
+<h2>العربي</h2>
+<button onclick="document.getElementById('arabic').src='https://www.youtube.com/embed/videoseries?list=PLg2283DxrrjU4F5fYefJL4cW5SVdeVZkL'">عرض محاضرات العربي</button>
+<iframe id="arabic"></iframe>
+</section>
+
+<footer>&copy; 2025 AMEER Plus | تصميم بواسطة سيد أمير</footer>
+</main>
+</body>
+</html>
